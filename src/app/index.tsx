@@ -39,7 +39,11 @@ export default function Index() {
       <FlatList
         data={items}
         keyExtractor={(item) => item.id}
-        renderItem={({ item }) => <ItemCard title={item.title} place={item.place} />}
+        renderItem={({ item }) => (
+          <Pressable onLongPress={() => setItems(items.filter((other) => other.id !== item.id))}>
+            <ItemCard title={item.title} place={item.place} />
+          </Pressable>
+        )}
         ItemSeparatorComponent={Separator}
         ListEmptyComponent={<Text>Nothing reported yet.</Text>}
       />
