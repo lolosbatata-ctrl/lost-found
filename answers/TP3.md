@@ -11,3 +11,6 @@ On startup items is [] until loading finishes. Without the check, the second use
 
 ## Question 3
 result.canceled is true (and result.assets is null), so no photo is set.
+
+## Question 4
+The camera gives the app live access to a sensor, which is sensitive, so the user must allow it. The gallery picker is a screen run by the system: the user chooses one image and only that image is handed to the app.
