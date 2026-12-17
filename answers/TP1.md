@@ -26,3 +26,11 @@ _To fill in after I run this myself:_ confirm the message on the emulator.
 
 ## Question 7
 With an empty array the screen shows "0 items reported", the form and "Nothing reported yet.". An empty state tells the user that the app works and there is simply no data, instead of a blank screen that looks broken.
+
+## Question 8
+_To fill in after I run this myself:_ one visual difference between the emulator and the browser.
+
+## Final questions
+1. A prop is given to a component by its parent and is read-only for the component. State belongs to the component and can change it, which triggers a re-render.
+2. React Native draws native views, not HTML. A View is only a container; Text is the component that knows how to render characters.
+3. FlatList builds the rows from the data and only renders those on or near the screen, so long lists stay fast and use less memory.
