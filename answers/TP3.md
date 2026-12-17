@@ -14,3 +14,8 @@ result.canceled is true (and result.assets is null), so no photo is set.
 
 ## Question 4
 The camera gives the app live access to a sensor, which is sensitive, so the user must allow it. The gallery picker is a screen run by the system: the user chooses one image and only that image is handed to the app.
+
+## Question 5
+The first number is the latitude (north/south) and the second is the longitude (east/west).
+
+_To fill in after I run this myself:_ the two numbers shown on my emulator.
