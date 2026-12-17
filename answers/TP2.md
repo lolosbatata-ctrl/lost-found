@@ -9,3 +9,6 @@ The counter shows the number of items and how many are not claimed: "3 items rep
 
 ## Question 3
 Both screens use the same ItemsContext. The add screen calls addItem, which updates the state in ItemsProvider, and the home screen reads that state with useItems(), so it re-renders with the new item.
+
+## Question 4
+The id is part of the URL (/item/2). The hook useLocalSearchParams reads it, then items.find() gets the item with that id.
