@@ -19,3 +19,8 @@ The camera gives the app live access to a sensor, which is sensitive, so the use
 The first number is the latitude (north/south) and the second is the longitude (east/west).
 
 _To fill in after I run this myself:_ the two numbers shown on my emulator.
+
+## Question 6
+An item saved without a location has latitude undefined, and the link is only rendered when item.latitude !== undefined.
+
+_To fill in after I run this myself:_ the apps offered by the share sheet on my emulator.
