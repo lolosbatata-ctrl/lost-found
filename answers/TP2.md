@@ -6,3 +6,6 @@ TypeScript complains because Item now requires claimed, and the objects in START
 
 ## Question 2
 The counter shows the number of items and how many are not claimed: "3 items reported · 2 still waiting for their owner" with the starting data. The footer shows "Running on android" or "Running on web". The word comes from Platform.OS.
+
+## Question 3
+Both screens use the same ItemsContext. The add screen calls addItem, which updates the state in ItemsProvider, and the home screen reads that state with useItems(), so it re-renders with the new item.
