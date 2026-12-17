@@ -24,3 +24,11 @@ _To fill in after I run this myself:_ the two numbers shown on my emulator.
 An item saved without a location has latitude undefined, and the link is only rendered when item.latitude !== undefined.
 
 _To fill in after I run this myself:_ the apps offered by the share sheet on my emulator.
+
+## Question 7
+Instead of crashing, the app shows the alert "Location access was refused." It is handled in useMyLocation in add.tsx by: if (status !== 'granted') { Alert.alert('Location access was refused.'); return; }
+
+## Final questions
+1. npm install takes the version you ask for or the latest one. npx expo install picks the version that is compatible with the project's Expo SDK.
+2. They give access to private data (what is around you, where you are), so the OS requires the user's consent.
+3. Keep working fully offline as an installed app with its own storage, and integrate with the phone itself, such as the system share sheet, native dialogs and other apps.
