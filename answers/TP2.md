@@ -15,3 +15,6 @@ The id is part of the URL (/item/2). The hook useLocalSearchParams reads it, the
 
 ## Question 5
 The card becomes faded and shows "✓ Claimed", and the number of items still waiting goes down by one. On an iPhone, the same Switch would be drawn as the native iOS switch.
+
+## Question 6
+For /item/999 the app shows "This item does not exist (anymore)." with a link back to the list. The confirmation dialog does not appear in the browser: Alert dialogs with buttons only work on a device or emulator.
