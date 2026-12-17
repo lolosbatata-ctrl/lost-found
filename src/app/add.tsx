@@ -1,8 +1,9 @@
+import { File, Paths } from 'expo-file-system';
 import * as ImagePicker from 'expo-image-picker';
 import * as Location from 'expo-location';
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Alert, Image, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, Image, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 
 import { useItems } from '@/context/ItemsContext';
 
@@ -50,9 +51,20 @@ export default function AddScreen() {
     setCoords({ latitude: position.coords.latitude, longitude: position.coords.longitude });
   }
 
-  function save() {
+  async function save() {
     if (!canSave) return;
-    addItem({ title: title.trim(), place: place.trim(), photoUri, ...coords });
+    let savedUri = photoUri;
+    if (photoUri && Platform.OS !== 'web') {
+      try {
+        const extension = photoUri.split('.').pop() || 'jpg';
+        const copy = new File(Paths.document, `photo-${Date.now()}.${extension}`);
+        await new File(photoUri).copy(copy);
+        savedUri = copy.uri;
+      } catch {
+        Alert.alert('The photo could not be copied, the temporary file is used.');
+      }
+    }
+    addItem({ title: title.trim(), place: place.trim(), photoUri: savedUri, ...coords });
     router.back();
   }
 
