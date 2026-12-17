@@ -18,3 +18,27 @@ The card becomes faded and shows "✓ Claimed", and the number of items still wa
 
 ## Question 6
 For /item/999 the app shows "This item does not exist (anymore)." with a link back to the list. The confirmation dialog does not appear in the browser: Alert dialogs with buttons only work on a device or emulator.
+
+## Navigation map
+```
+                 tap "+ Report an item"
+  +-----------+ -----------------------> +-----------+
+  |   Home    |                          |    Add    |
+  |     /     | <----------------------- |   /add    |
+  |   items   |   Save (router.back())   |  addItem  |
+  +-----------+                          +-----------+
+     |      ^
+     |      | back, or Remove (router.back())
+     v      |
+  +----------------------------+
+  |  Item  /item/[id]          |
+  |  items, toggleClaimed,     |
+  |  removeItem                |
+  +----------------------------+
+    (Home -> Item: tap a card)
+```
+
+## Final questions
+1. State inside index.tsx is private to that screen. The add and detail screens need the same list, so it moved into a context above all of them.
+2. They mark a dynamic segment: one file handles /item/1, /item/2, ... and the value is available as the parameter id.
+3. It pops the current screen off the stack and shows the one below it.
