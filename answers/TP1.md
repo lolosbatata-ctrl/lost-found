@@ -18,3 +18,11 @@ The counter goes up by one (with 4 starting items: 4 before, 5 after). The two f
 
 ## Question 6
 push modifies the existing array, so React receives the same array and may not re-render. [newItem, ...items] creates a new array, so React detects the change.
+
+## Question 3
+According to the TP sheet, the message is: "Text strings must be rendered within a <Text> component." The rule: in React Native all text must be inside a <Text>, it cannot be placed directly in a <View>.
+
+_To fill in after I run this myself:_ confirm the message on the emulator.
+
+## Question 7
+With an empty array the screen shows "0 items reported", the form and "Nothing reported yet.". An empty state tells the user that the app works and there is simply no data, instead of a blank screen that looks broken.
