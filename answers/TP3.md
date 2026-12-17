@@ -8,3 +8,6 @@ Versions installed (read from package.json):
 
 ## Question 2
 On startup items is [] until loading finishes. Without the check, the second useEffect would save that empty array right away and could overwrite the items already stored on the device.
+
+## Question 3
+result.canceled is true (and result.assets is null), so no photo is set.
