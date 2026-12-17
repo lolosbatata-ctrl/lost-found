@@ -56,8 +56,8 @@ const styles = StyleSheet.create({
   count: { color: '#6b7280', marginBottom: 12 },
   form: { gap: 8, marginBottom: 16 },
   input: { backgroundColor: '#ffffff', borderWidth: 1, borderColor: '#d1d5db', borderRadius: 8, padding: 12, fontSize: 16 },
-  button: { backgroundColor: '#2563eb', borderRadius: 8, padding: 14, alignItems: 'center' },
+  button: { backgroundColor: '#7c3aed', borderRadius: 20, padding: 14, alignItems: 'center' },
   buttonDisabled: { opacity: 0.4 },
-  buttonText: { color: '#ffffff', fontWeight: '600', fontSize: 16 },
+  buttonText: { color: '#ffffff', fontWeight: '700', fontSize: 17 },
   separator: { height: 10 },
 });
