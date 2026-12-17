@@ -12,3 +12,6 @@ Both screens use the same ItemsContext. The add screen calls addItem, which upda
 
 ## Question 4
 The id is part of the URL (/item/2). The hook useLocalSearchParams reads it, then items.find() gets the item with that id.
+
+## Question 5
+The card becomes faded and shows "✓ Claimed", and the number of items still waiting goes down by one. On an iPhone, the same Switch would be drawn as the native iOS switch.
